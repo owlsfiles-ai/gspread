@@ -1,5 +1,14 @@
 # Google Spreadsheets Python API v4
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+هذا المستودع **fork** من [burnash/gspread](https://github.com/burnash/gspread)، وليس مشروعًا أصليًا لهذا الحساب. / This repository is a **fork** of [burnash/gspread](https://github.com/burnash/gspread), not an original project of this account.
+
+- إصدارات المشروع الأصلي / Upstream releases: https://github.com/burnash/gspread/releases
+- أرشيف ZIP لفرع `master` في هذا الـfork / ZIP archive of this fork's `master` branch: https://github.com/owlsfiles-ai/gspread/archive/refs/heads/master.zip
+<!-- downloads:end -->
+
 ![main workflow](https://img.shields.io/github/actions/workflow/status/burnash/gspread/main.yaml?logo=github)
 ![GitHub licence](https://img.shields.io/pypi/l/gspread?logo=github)
 ![GitHub downloads](https://img.shields.io/github/downloads-pre/burnash/gspread/latest/total?logo=github)
